@@ -44,7 +44,7 @@ jobs:
         run: npm ci
 
       - name: Override bein.com channels with our fixed copy
-        run: cp channels/bein.com_ar.channels.xml epg-tool/sites/bein.com/bein.com_ar.channels.xml
+        run: cp channels/bein.com_en.channels.xml epg-tool/sites/bein.com/bein.com_en.channels.xml
 
       - name: Generate guides
         working-directory: epg-tool
@@ -55,7 +55,7 @@ jobs:
             --days=5 \
             --maxConnections=5
           npm run grab --- \
-            --channels=sites/shahid.mbc.net/shahid.mbc.net_ar.channels.xml \
+            --channels=sites/shahid.mbc.net/shahid.mbc.net_en.channels.xml \
             --output=../shahid.mbc.net.xml \
             --days=5 \
             --maxConnections=5
@@ -65,14 +65,19 @@ jobs:
             --days=5 \
             --maxConnections=5
           npm run grab --- \
-            --channels=sites/bein.com/bein.com_ar.channels.xml \
+            --channels=sites/bein.com/bein.com_en.channels.xml \
             --output=../bein.com.xml \
+            --days=5 \
+            --maxConnections=5
+          npm run grab --- \
+            --channels=sites/artonline.tv/artonline.tv.channels.xml \
+            --output=../artonline.tv.xml \
             --days=5 \
             --maxConnections=5
 
       - name: Stats
         run: |
-          for f in osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml; do
+          for f in osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml artonline.tv.xml; do
             echo "$f: $(wc -c < $f) bytes, channels: $(grep -c '<channel ' $f || true), programmes: $(grep -c '<programme ' $f || true)"
           done
 
@@ -80,7 +85,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml
+          git add osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml artonline.tv.xml
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
