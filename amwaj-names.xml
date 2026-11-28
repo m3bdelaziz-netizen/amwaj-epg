@@ -111,4 +111,25 @@
   <channel id="beINMovies4Family.qa@SD">
     <display-name>BEIN MOVIES FAMILY</display-name>
   </channel>
+  <channel id="ARTHekayat.sa@SD">
+    <display-name>ART HEKAYAT</display-name>
+  </channel>
+  <channel id="ARTHekayat2.sa@SD">
+    <display-name>ART HEKAYAT 2</display-name>
+  </channel>
+  <channel id="ARTAflam1.sa@SD">
+    <display-name>ART AFLAM 1</display-name>
+  </channel>
+  <channel id="ARTAflam2.sa@SD">
+    <display-name>ART AFLAM 2</display-name>
+  </channel>
+  <channel id="ARTCinema.sa@SD">
+    <display-name>ART CINEMA</display-name>
+  </channel>
+  <channel id="MoviesAction.sa@SD">
+    <display-name>|AR| Movies Action</display-name>
+  </channel>
+  <channel id="Aflam.sa@SD">
+    <display-name>|AR| AFLAM</display-name>
+  </channel>
 </tv>
