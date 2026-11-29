@@ -43,8 +43,11 @@ jobs:
         working-directory: epg-tool
         run: npm ci
 
-      - name: Override bein.com channels with our fixed copy
-        run: cp channels/bein.com_en.channels.xml epg-tool/sites/bein.com/bein.com_en.channels.xml
+      - name: Override channels with our fixed copies
+        run: |
+          cp channels/bein.com_en.channels.xml epg-tool/sites/bein.com/bein.com_en.channels.xml
+          cp channels/epgshare01.online_AE1.channels.xml epg-tool/sites/epgshare01.online/epgshare01.online_AE1.channels.xml
+          cp channels/rotana.net_ar.channels.xml epg-tool/sites/rotana.net/rotana.net_ar.channels.xml
 
       - name: Generate guides
         working-directory: epg-tool
@@ -75,10 +78,25 @@ jobs:
             --days=5 \
             --maxConnections=5
 
+      - name: Generate extra guides (epgshare01 + Rotana trial)
+        working-directory: epg-tool
+        continue-on-error: true
+        run: |
+          npm run grab --- \
+            --channels=sites/epgshare01.online/epgshare01.online_AE1.channels.xml \
+            --output=../epgshare01.online.xml \
+            --days=5 \
+            --maxConnections=5 || echo "epgshare01 grab failed"
+          npm run grab --- \
+            --channels=sites/rotana.net/rotana.net_ar.channels.xml \
+            --output=../rotana.net.xml \
+            --days=5 \
+            --maxConnections=5 || echo "rotana grab failed"
+
       - name: Stats
         run: |
-          for f in osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml artonline.tv.xml; do
-            echo "$f: $(wc -c < $f) bytes, channels: $(grep -c '<channel ' $f || true), programmes: $(grep -c '<programme ' $f || true)"
+          for f in osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml artonline.tv.xml epgshare01.online.xml rotana.net.xml; do
+            if [ -f "$f" ]; then echo "$f: $(wc -c < $f) bytes, channels: $(grep -c '<channel ' $f || true), programmes: $(grep -c '<programme ' $f || true)"; else echo "$f: missing"; fi
           done
 
       - name: Commit and push
@@ -86,6 +104,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add osn.com.xml shahid.mbc.net.xml elcinema.com.xml bein.com.xml artonline.tv.xml
+          git add epgshare01.online.xml rotana.net.xml 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
