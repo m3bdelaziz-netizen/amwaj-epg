@@ -58,17 +58,17 @@
   <channel site="bein.com" site_id="entertainment#27" lang="en" xmltv_id="EuronewsEnglish.fr@SD">27</channel>
   <channel site="bein.com" site_id="entertainment#17" lang="en" xmltv_id="Fatafeat.ae@SD">17</channel>
   <channel site="bein.com" site_id="entertainment#14" lang="en" xmltv_id="FoodNetworkEMEA.us@SD">14</channel>
-  <channel site="bein.com" site_id="entertainment#6" lang="en" xmltv_id="FoxActionMoviesMENA.hk@SD">6</channel>
+  <channel site="bein.com" site_id="entertainment#6" lang="en" xmltv_id="BEINBoxOffice2.qa@SD">BoxOffice2</channel>
   <channel site="bein.com" site_id="entertainment#13" lang="en" xmltv_id="FoxArabia.ae@SD">13</channel>
   <channel site="bein.com" site_id="entertainment#18" lang="en" xmltv_id="FoxLifeMiddleEast.ae@SD">18</channel>
-  <channel site="bein.com" site_id="entertainment#5" lang="en" xmltv_id="FoxMoviesMiddleEast.us@SD">5</channel>
+  <channel site="bein.com" site_id="entertainment#5" lang="en" xmltv_id="BEINBoxOffice1.qa@SD">BoxOffice1</channel>
   <channel site="bein.com" site_id="entertainment#15" lang="en" xmltv_id="HGTVArabia.us@SD">15</channel>
   <channel site="bein.com" site_id="entertainment#30" lang="en" xmltv_id="JeemTV.qa@SD">30</channel>
   <channel site="bein.com" site_id="entertainment#19" lang="en" xmltv_id="MTV80s.uk@SD">19</channel>
   <channel site="bein.com" site_id="entertainment#20" lang="en" xmltv_id="MTV90s.uk@SD">20</channel>
   <channel site="bein.com" site_id="entertainment#23" lang="en" xmltv_id="">beINJUNIOR</channel>
   <channel site="bein.com" site_id="entertainment#24" lang="en" xmltv_id="">JeemTV</channel>
-  <channel site="bein.com" site_id="entertainment#7" lang="en" xmltv_id="StarMoviesMiddleEast.ae@SD">7</channel>
+  <channel site="bein.com" site_id="entertainment#7" lang="en" xmltv_id="BEINStarAction.qa@SD">StarAction</channel>
   <channel site="bein.com" site_id="entertainment#16" lang="en" xmltv_id="StarWorldMiddleEast.ae@SD">16</channel>
   <channel site="bein.com" site_id="entertainment#12" lang="en" xmltv_id="beINGourmet.qa@SD">beINGOURMET</channel>
 </channels>

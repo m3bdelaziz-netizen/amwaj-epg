@@ -132,4 +132,25 @@
   <channel id="Aflam.sa@SD">
     <display-name>|AR| AFLAM</display-name>
   </channel>
+  <channel id="OnTimeSports.ae@SD">
+    <display-name>ON Time Sports 1</display-name>
+  </channel>
+  <channel id="CNBCArabiya.ae@SD">
+    <display-name>CNBC Arabiya</display-name>
+  </channel>
+  <channel id="BEINBoxOffice1.qa@SD">
+    <display-name>BEIN BOXOFFICE 1</display-name>
+  </channel>
+  <channel id="BEINBoxOffice2.qa@SD">
+    <display-name>BEIN BOXOFFICE 2</display-name>
+  </channel>
+  <channel id="BEINStarAction.qa@SD">
+    <display-name>BEIN Star ACTION</display-name>
+  </channel>
+  <channel id="OSNKids.ae@SD">
+    <display-name>BEIN TCM</display-name>
+  </channel>
+  <channel id="RotanaClip.sa@SD">
+    <display-name>Rotana Clip</display-name>
+  </channel>
 </tv>
