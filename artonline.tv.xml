@@ -1,31 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261130">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261201">
 <channel id="ARTAflam1.sa@SD"><display-name>افلام 1</display-name><icon src="https://i.imgur.com/aeY4ax8.png"/></channel>
 <channel id="ARTAflam2.sa@SD"><display-name>افلام 2</display-name><icon src="https://i.imgur.com/icE2WOw.png"/></channel>
 <channel id="ARTCinema.sa@SD"><display-name>سينما</display-name><icon src="https://i.imgur.com/urnaqiu.png"/></channel>
 <channel id="ARTHekayat.sa@SD"><display-name>حكايات</display-name><icon src="https://i.imgur.com/kzNnSoV.png"/></channel>
 <channel id="ARTHekayat2.sa@SD"><display-name>حكايات 2</display-name><icon src="https://i.imgur.com/EfzfrOL.png"/></channel>
-<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العطار و السبع بنات</title><desc lang="ar">العطار و السبع بنات</desc></programme>
-<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أحلام الفتى الطائر</title><desc lang="ar">أحلام الفتى الطائر</desc></programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الوصي</title><desc lang="ar">الوصي</desc></programme>
-<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العودة</title><desc lang="ar">العودة</desc></programme>
-<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">زمن عماد الدين</title><desc lang="ar">زمن عماد الدين</desc></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">صباح الورد</title><desc lang="ar">صباح الورد</desc></programme>
-<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العطار و السبع بنات</title><desc lang="ar">العطار و السبع بنات</desc></programme>
-<programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أحلام الفتى الطائر</title><desc lang="ar">أحلام الفتى الطائر</desc></programme>
-<programme start="20261130050000 +0000" stop="20261130060000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الوصي</title><desc lang="ar">الوصي</desc></programme>
-<programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العودة</title><desc lang="ar">العودة</desc></programme>
-<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">زمن عماد الدين</title><desc lang="ar">زمن عماد الدين</desc></programme>
-<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">صباح الورد</title><desc lang="ar">صباح الورد</desc></programme>
-<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العطار و السبع بنات</title><desc lang="ar">العطار و السبع بنات</desc></programme>
-<programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أحلام الفتى الطائر</title><desc lang="ar">أحلام الفتى الطائر</desc></programme>
-<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الوصي</title><desc lang="ar">الوصي</desc></programme>
-<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العودة</title><desc lang="ar">العودة</desc></programme>
-<programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">زمن عماد الدين</title><desc lang="ar">زمن عماد الدين</desc></programme>
-<programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">صباح الورد</title><desc lang="ar">صباح الورد</desc></programme>
-<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العطار و السبع بنات</title><desc lang="ar">العطار و السبع بنات</desc></programme>
-<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أحلام الفتى الطائر</title><desc lang="ar">أحلام الفتى الطائر</desc></programme>
-<programme start="20261130170400 +0000" stop="20261130180400 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الوصي</title><desc lang="ar">الوصي</desc></programme>
-<programme start="20261130175900 +0000" stop="20261130185900 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">العودة</title><desc lang="ar">العودة</desc></programme>
-<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">زمن عماد الدين</title><desc lang="ar">زمن عماد الدين</desc></programme>
-<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">صباح الورد</title><desc lang="ar">صباح الورد</desc></programme>
 </tv>
